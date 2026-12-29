@@ -7,7 +7,6 @@ A free LaTeX editor for the Mac, with a live PDF beside your source. It compiles
 ## Install
 
 1. Open the file and drag Quire to Applications.
-2. Open Quire. The first time, macOS blocks it, because Apple has not checked this app.
-3. Go to System Settings, then Privacy & Security, and choose **Open Anyway**.
+2. Open Quire. The first time, macOS asks whether to open an app from the internet. Choose **Open**.
 
 This repository holds the installers. Questions: quire@flatmate.page
